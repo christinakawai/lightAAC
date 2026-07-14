@@ -155,8 +155,19 @@ function App() {
   }
 
   return (
-    <div>
-      <div style={{ position: 'relative', width: '50%', aspectRatio: '16 / 9', margin: '0 auto'}}>
+    <div style={{
+      display: 'flex',
+      justifyContent: 'center',
+      alignItems: 'center',
+      minHeight: '100vh',
+      width: '100%',
+      gap: '12px',
+    }}>
+      <div style={{ 
+        position: 'relative',
+        width: '50%',
+        aspectRatio: '16 / 9',
+      }}>
         <video ref={videoRef} autoPlay playsInline style={{ width: '100%', display: 'block' }} />
         <canvas ref={canvasRef} style={{
           position: 'absolute',
